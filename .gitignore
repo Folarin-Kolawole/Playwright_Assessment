@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Downloads
+downloads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
